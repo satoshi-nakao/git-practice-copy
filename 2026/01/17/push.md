@@ -1,3 +1,2 @@
 featureブランチをgithubにpushする演習を実施する
 午後はgithubのfeatureブランチへpushする練習を実施する
-pushを取り消すための練習を実施する。この行は消す
