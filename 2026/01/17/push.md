@@ -1,0 +1,2 @@
+featureブランチをgithubにpushする演習を実施する
+午後はgithubのfeatureブランチへpushする練習を実施する
