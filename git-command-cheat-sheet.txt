@@ -1,0 +1,4 @@
+# ローカルの feature を削除
+git branch -d
+# リモートの feature を削除
+git push origin --delete
